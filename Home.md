@@ -3,7 +3,7 @@ Welcome to the ku-polls wiki!
 A wiki containing documentation for this KU Polls repository. Including some documents and iteration plans.
 
 ## Documents
-* [[Vision]]
+* [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
 
