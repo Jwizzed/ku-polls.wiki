@@ -1,5 +1,5 @@
 Documents
-  * [[Vision]]
+  * [[Vision Statement]]
   * [[Requirements]]
   * [[Development Plan]]
 
