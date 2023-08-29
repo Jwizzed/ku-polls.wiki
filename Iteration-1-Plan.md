@@ -1,7 +1,5 @@
-# This is a template, fixing soon 
-
 ## Goal
-A workable web app that displays poll questions and allows visitors to select a poll question from a list of responses. The application displays the correct number of "votes" for each choice in the selected poll question. The results are retained even if the application is restarted.
+The goal is to create a web application for conducting polls with multiple choice questions. Users can view a list of poll questions and vote on them. The application will display the number of votes for each choice in real time. Votes are saved so results persist across application restarts.
 
 ## Features
 1. Display a list of the most recent poll questions.
@@ -17,12 +15,4 @@ A workable web app that displays poll questions and allows visitors to select a 
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Savetang19/projects/2/views/2).
-
-## Retrospective Summary
-### What went right?
-Following the tutorial. The web can function normally, and visitors can vote and view the results.
-### What went wrong?
-During the work, I frequently misspell words, causing the code to run incorrectly sometimes.
-### What have I learned?
-I have learned about the basic Django but not that much.
+All tasks were recorded on the [Iteration 1](https://github.com/users/Jwizzed/projects/1).
