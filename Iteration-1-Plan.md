@@ -14,5 +14,13 @@ The goal is to create a web application for conducting polls with multiple choic
 1. Application displays a list of active polls and allows voting on each poll.
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
+## Acceptance Criteria
+1. User can view a list of poll questions on the home page
+2. Clicking on a poll question takes the user to a page with the question and choices
+3. User can select a choice and click Vote to submit their vote
+4. After voting, user sees the total votes for each choice updated
+5. Poll data persists across restarts of the application
+6. Admin users can add, edit, and delete polls
+
 ## Tasks
 All tasks were recorded on the [Iteration 1](https://github.com/users/Jwizzed/projects/1).
