@@ -17,7 +17,6 @@ The goal of this iteration is to add an end date to polls, improve the navigatio
 1. Voting Logic Enhancements
 2. Navigation and Page Enhancements
 3. Code Quality Improvements
-4. UI Enhancements
 
 ## Acceptance Criteria
 1. Poll model has start and end date fields.
