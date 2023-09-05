@@ -2,7 +2,7 @@
 
 The application will be implemented in 4 iterations. Each iteration has a duration of one week. 
 
-At the start of each iteration, the project pland and project requirements are reviewed and updated as necessary, and an iteration plan is created.  A task board and issues are used to record and track work and defects.
+At the start of each iteration, the project plan and project requirements are reviewed and updated as necessary, and an iteration plan is created.  A task board and issues are used to record and track work and defects.
 
 ## Timeline
 
@@ -41,6 +41,14 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Voting is only allowed during the specified start and end dates for a poll.|
+|           | Navigation provides links between all pages.|
+|           | Results can be viewed without voting.|
+|           | Results page is visually improved.|
+|           | Configuration data moved out of code into .env file.|
+|           | Models and views have docstrings.|
+|           | Tests run automatically on GitHub.|
+
 
 ## Technology and Tools
 
