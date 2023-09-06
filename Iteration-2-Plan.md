@@ -11,10 +11,13 @@ The goal of this iteration is to add an end date to polls, improve the navigatio
 7. Automate running tests on GitHub.
 
 ## Milestones
-1. Voting Logic Enhancements
-2. Navigation and Page Enhancements
-3. Code Quality Improvements
-4. Document Improvements
+1. Voting is only allowed during the specified start and end dates for a poll.
+2. Navigation provides links between all pages.
+3. Results can be viewed without voting.
+4. Results page is visually improved.
+5. Configuration data moved out of code into .env file.
+6. Models and views have docstrings.
+7. Tests run automatically on GitHub.
 
 ## Acceptance Criteria
 1. Poll model has start and end date fields.
