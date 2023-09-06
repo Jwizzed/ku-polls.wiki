@@ -2,16 +2,13 @@
 The goal of this iteration is to add an end date to polls, improve the navigation and page layout, and add some useful methods so that viewers can query a poll using methods instead of testing attributes directly. Another goal is to externalize data for security and portability and it going to have a unit test added in this iteration as well.
 
 ## Features
-1. Add an end date for voting on polls. Voting is only allowed between the start date and end date.
-2. Improve navigation between pages.
-3. Allow viewing results without voting.
-4. Redirect to polls index if try to vote when not allowed. Show error message.
-5. Redirect to polls index if someone goes to the base URL of the web site
-6. Remove vote again, user can vote multiple time but only one choice.
-7. Improve appearance of results page.
-8. Externalize configuration settings.
-9. Add docstrings to models and views.
-10. Automate running tests on GitHub.
+1. Voting is only allowed between the start date and end date.
+2. Allow viewing results without voting.
+3. Redirect to polls index if try to vote when not allowed. Show error message.
+4. Redirect to polls index if someone goes to the base URL of the web site
+5. Remove vote again, user can vote multiple time but only one choice.
+6. Externalize configuration settings.
+7. Automate running tests on GitHub.
 
 ## Milestones
 1. Voting Logic Enhancements
