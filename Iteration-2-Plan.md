@@ -2,13 +2,11 @@
 The goal of this iteration is to add an end date to polls, improve the navigation and page layout, and add some useful methods so that viewers can query a poll using methods instead of testing attributes directly. Another goal is to externalize data for security and portability and it going to have a unit test added in this iteration as well.
 
 ## Features
-1. Voting is only allowed between the start date and end date.
-2. Allow viewing results without voting.
-3. Redirect to polls index if try to vote when not allowed. Show error message.
-4. Redirect to polls index if someone goes to the base URL of the web site
-5. Remove vote again, user can vote multiple time but only one choice.
-6. Externalize configuration settings.
-7. Automate running tests on GitHub.
+1. Introduce an end_date attribute in the Question class to determine the voting deadline; if end_date is null, voting is permissible anytime post the pub_date, and default pub_date to the current date and time.
+2. Implement is_published to verify if a question is currently or has been published and introduce can_vote to ascertain if voting is currently permissible for a question.
+3. Redirect users accessing the base URL directly to the polls index page, offer links for users to view poll results without the need to vote, enhance inter-page navigation with intuitive links, and revamp the voting results page for a cleaner look.
+4. Externalize essential configuration data from settings.py to a .env file and ensure the application functions seamlessly with the new .env configuration.
+5. Develop unit tests for the is_published and can_vote methods and implement a GitHub Action to automate the running of unit tests.
 
 ## Milestones
 1. Voting is only allowed during the specified start and end dates for a poll.
