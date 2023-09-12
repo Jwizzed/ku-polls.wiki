@@ -3,7 +3,7 @@ The primary objective of this iteration is to enhance the voting system by intro
 
 ## Features
 1. Add a link in the navigation bar to “Login”, “Logout”, and "Register" to the polls.
-2. Add authentication in order to vote. A visitor must first authenticate (log in).
+2. Add authentication in order to vote. A visitor must first authenticate.
 3. Unauthenticated visitors cannot vote. In this case, a poll's detail page has a link to login.
 4. Each visitor is allowed only one vote per poll question.
 5. A visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote.
