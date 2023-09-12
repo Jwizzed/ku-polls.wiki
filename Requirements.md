@@ -16,3 +16,8 @@
 16. The poll results page is visually improved to show vote totals in a column without bullets.
 17. Unit tests are automated on GitHub to run on every code change.
 18. The default sort order for polls is by start date, newest first.
+19. A navigation bar is present with options for users to “Login”, “Logout”, and "Register".
+20. Both unauthenticated and authenticated users can view poll results.
+21. Unauthenticated users (visitors) cannot vote. In this case, a poll's detail page has a link to login.
+22. Each user is allowed only one vote per poll question.
+23. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected.
