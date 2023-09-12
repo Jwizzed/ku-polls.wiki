@@ -48,7 +48,11 @@ At the start of each iteration, the project plan and project requirements are re
 |           | Configuration data moved out of code into .env file.|
 |           | Models and views have docstrings.|
 |           | Tests run automatically on GitHub.|
-
+|     3     | Implement a navigation bar with options for users to “Login”, “Logout”, and "Register".|
+|           | Tests run automatically on GitHub.|
+|           | Tests run automatically on GitHub.|
+|           | Tests run automatically on GitHub.|
+|           | Tests run automatically on GitHub.|
 
 ## Technology and Tools
 
