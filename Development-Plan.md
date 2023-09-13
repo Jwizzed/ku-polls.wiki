@@ -51,7 +51,7 @@ At the start of each iteration, the project plan and project requirements are re
 |           | Tests run automatically on GitHub.|
 |     3     | Implement a navigation bar with options for users to “Login”, “Logout”, and "Register".|
 |           | Ensure that unauthenticated visitors can view poll results.|
-|           | Prompt unauthenticated visitors with a popup to “Login” or "Register" when they attempt to vote.|
+|           | Bring unauthenticated visitors to “Login” or "Register" when they attempt to vote.|
 |           | Allow authenticated visitors to vote only once per poll question.|
 |           | Provide authenticated visitors with the ability to change their vote during the voting period.|
 |           | Display the previously selected choice when an authenticated user revisits a poll they've already voted on.|
