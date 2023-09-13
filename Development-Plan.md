@@ -29,6 +29,7 @@ At the start of each iteration, the project plan and project requirements are re
 |           | Unauthenticated visitors cannot vote. In this case, a poll's detail page has a link to login.|
 |           | Each visitor is allowed only one vote per poll question.|
 |           | A visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote.|
+|           | Add an authentication page.|
 |           | If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected.|
 |     4     | Create data fixtures for initial users and polls data.|
 |           | Write installation instructions for the application. |
