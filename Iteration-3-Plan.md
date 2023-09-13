@@ -8,7 +8,7 @@ The primary objective of this iteration is to enhance the voting system by intro
 4. Each visitor is allowed only one vote per poll question.
 5. A visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote.
 6. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected. 
-7. Add an authentication templates
+7. Add an authentication page.
 
 ## Milestone
 1. Implement a navigation bar with options for users to “Login”, “Logout”, and "Register".
@@ -17,6 +17,7 @@ The primary objective of this iteration is to enhance the voting system by intro
 4. Allow authenticated visitors to vote only once per poll question.
 5. Provide authenticated visitors with the ability to change their vote during the voting period.
 6. Display the previously selected choice when an authenticated user revisits a poll they've already voted on.
+7. Add an authentication templates
 
 ## Acceptance Criteria
 1. A navigation bar is present with options for users to “Login”, “Logout”, and "Register".
