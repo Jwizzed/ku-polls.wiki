@@ -55,6 +55,7 @@ At the start of each iteration, the project plan and project requirements are re
 |           | Allow authenticated visitors to vote only once per poll question.|
 |           | Provide authenticated visitors with the ability to change their vote during the voting period.|
 |           | Display the previously selected choice when an authenticated user revisits a poll they've already voted on.|
+|           | Add an authentication templates.|
 
 ## Technology and Tools
 
