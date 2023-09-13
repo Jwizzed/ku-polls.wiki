@@ -13,7 +13,7 @@ The primary objective of this iteration is to enhance the voting system by intro
 ## Milestone
 1. Implement a navigation bar with options for users to “Login”, “Logout”, and "Register".
 2. Ensure that unauthenticated visitors can view poll results.
-3. Prompt unauthenticated visitors with a popup to “Login” or "Register" when they attempt to vote.
+3. Bring unauthenticated visitors to “Login” or "Register" when they attempt to vote.
 4. Allow authenticated visitors to vote only once per poll question.
 5. Provide authenticated visitors with the ability to change their vote during the voting period.
 6. Display the previously selected choice when an authenticated user revisits a poll they've already voted on.
