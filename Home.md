@@ -6,6 +6,7 @@ A wiki containing documentation for this KU Polls repository. Including some doc
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
+* [[Domain Model]]
 
 ## Iteration Plans
 * [[Iteration 1 Plan]]
