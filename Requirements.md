@@ -1,23 +1,42 @@
-1. Visitors can view and vote on published polls.
-2. Users must log in to vote.
-3. Users can change their vote while a poll is open.
-4. Navigation provides links between the homepage, voting, results, and back to the homepage.
-5. Polls have a start and end date. They are unpublished before start date and closed after end date.
-6. Published polls are visible to all visitors.
-7. Unpublished or closed polls cannot be voted on.
-8. Administrators can create, edit, and delete poll questions, choices, start date, and end date.
-9. Results show total votes and vote count per choice.
-10. Homepage lists available polls.
-11. Invalid poll URLs redirect to the homepage.
-12. Poll questions, choices, votes, and dates are stored in a database.
-13. Sensitive or environment-specific data is stored separately from code.
-14. The application redirects the user to the homepage if they try to vote on a poll that is not currently open for voting.
-15. Users can view poll results without voting
-16. The poll results page is visually improved to show vote totals in a column without bullets.
-17. Unit tests are automated on GitHub to run on every code change.
-18. The default sort order for polls is by start date, newest first.
-19. A navigation bar is present with options for users to “Login”, “Logout”, and "Register".
-20. Both unauthenticated and authenticated users can view poll results.
-21. Unauthenticated users (visitors) cannot vote. In this case, a poll's detail page has a link to login.
-22. Each user is allowed only one vote per poll question.
-23. If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected.
+## Poll Interaction
+
+- Visitors have the ability to view and cast votes on polls that have been published.
+- Polls are subject to a start and end date. Prior to the start date, they remain unpublished, and post the end date, they are considered closed.
+- Once a poll is published, it becomes visible to all site visitors.
+- Polls that are either unpublished or have already closed are not open for voting.
+- In the event of an invalid poll URL, users are redirected to the homepage.
+- If a user attempts to vote on a poll that isn't currently accepting votes, they are redirected to the homepage.
+- The default order for displaying polls is based on their start date, with the most recent ones appearing first.
+
+## User Authentication and Voting
+
+- To cast a vote, users are required to log in.
+- Users have the flexibility to modify their vote as long as the poll remains open.
+- Unauthenticated users, or visitors, are restricted from voting. When such users access a poll's detail page, they are presented with a  link prompting them to log in.
+- Every user is limited to one vote for each poll question. If a user revisits a poll they've already voted on, their previous choice is  highlighted among the list of options.
+
+## Navigation and User Interface
+
+- The navigation system offers links that connect the homepage, voting section, results page, and a link to return to the homepage.
+- A navigation bar is prominently displayed, providing options for users to "Login", "Logout", and "Register".
+- The homepage prominently lists all available polls for ease of access.
+- Users, irrespective of their authentication status, can view the results of polls.
+- The design of the poll results page has been enhanced to display vote totals in a column format, devoid of bullet points.
+
+## Administrative Functions
+
+- Administrators possess the capability to create, modify, and delete various poll elements including questions, choices, as well as start and end dates.
+
+## Results and Data Display
+
+- The results section showcases the total number of votes alongside the count of votes for each individual choice.
+- Users can access and view the results of a poll without necessarily having to vote.
+
+## Data Management
+
+- All data pertaining to poll questions, choices, votes, and associated dates are securely stored within a database.
+- Any data that is sensitive or specific to the environment is stored separately, ensuring it remains distinct from the main codebase.
+
+## Testing and Development
+
+- Unit tests have been automated on GitHub, set to execute with every modification to the code.
