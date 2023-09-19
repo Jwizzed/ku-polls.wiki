@@ -40,8 +40,8 @@ The goal of this iteration is to complete the remaining functionality and prepar
 
 4. Flake8 passes with only allowed exceptions.
 
-5. The v1.0.0 release and tag are visible on GitHub.
+5. Sample poll data from fixtures is visible in the application.
 
-6. Sample poll data from fixtures is visible in the application.
+6. The v1.0.0 release and tag are visible on GitHub.
 
 ## Tasks
