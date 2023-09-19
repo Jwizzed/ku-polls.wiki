@@ -56,11 +56,9 @@ At the start of each iteration, the project plan and project requirements are re
 |           | Display the previously selected choice when an authenticated user revisits a poll they've already voted on.|
 |           | Tell a user that they did.|
 |           | Add an authentication templates.|
-|     4     | Polls are sorted by date on the index page.|
-|           | Installation instructions document is added.|
+|     4     | Installation instructions document is added.|
 |           | Code is cleaned up|
 |           | Seperately create data fixtures.|
-|           | Installation test is working.|
 |           | All issues from peer review are closed.|
 |           | v1.0.0 release is created on GitHub.|
 
