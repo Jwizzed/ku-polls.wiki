@@ -34,19 +34,15 @@ The goal of this iteration is to complete the remaining functionality and prepar
 
 ## Acceptance Criteria  
 
-1. Polls are displayed sorted from newest to oldest.
+1. Installation.md contains instructions for installing, configuring, and running the app.
 
-2. Installation.md contains instructions for installing, configuring, and running the app.
+2. No open issues remain from peer review. 
 
-3. No open issues remain from peer review. 
+3. Flake8 passes with only allowed exceptions.
 
-4. Flake8 passes with only allowed exceptions.
+4. Sample poll data from fixtures is visible in the application.
 
-5. Sample poll data from fixtures is visible in the application.
-
-6. Installation test is working.
-
-7. The v1.0.0 release and tag are visible on GitHub.
+5. The v1.0.0 release and tag are visible on GitHub.
 
 ## Tasks
 All tasks were recorded on the [Iteration 4](https://github.com/users/Jwizzed/projects/1/views/13).
