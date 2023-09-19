@@ -22,7 +22,7 @@ The goal of this iteration is to complete the remaining functionality and prepar
 
 2. Installation instructions document is added. 
 
-3. Code is cleaned up per flake8.
+3. Code is cleaned up
 
 4. Seperately create data fixtures.
 
