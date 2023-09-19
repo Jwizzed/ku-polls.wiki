@@ -22,13 +22,15 @@ The goal of this iteration is to complete the remaining functionality and prepar
 
 2. Installation instructions document is added. 
 
-3. All issues from peer review are closed.
+3. Code is cleaned up per flake8.
 
-4. Code is cleaned up per flake8.
+4. Seperately create data fixtures.
 
-5. Seperately create data fixtures.
+5. Installation test is working.
 
-6. v1.0.0 release is created on GitHub.
+6. All issues from peer review are closed.
+
+7. v1.0.0 release is created on GitHub.
 
 ## Acceptance Criteria  
 
@@ -42,6 +44,8 @@ The goal of this iteration is to complete the remaining functionality and prepar
 
 5. Sample poll data from fixtures is visible in the application.
 
-6. The v1.0.0 release and tag are visible on GitHub.
+6. Installation test is working.
+
+7. The v1.0.0 release and tag are visible on GitHub.
 
 ## Tasks
